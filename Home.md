@@ -2,11 +2,11 @@ Welcome to the Soft-Tarea-1 wiki!
 
 Somos un equipo de trabajo del grupo 101 de prácticas Ingeniería de la Salud
 
-**Claudia Tundidor Zamora @ctz1002 
+**Claudia Tundidor Zamora @ctz1002**
 
-Milagros Varela San @Milagrosvarelasan
+**Milagros Varela San @Milagrosvarelasan**
 
-Nicolás Planas García @nicolassplanass**
+**Nicolás Planas García @nicolassplanass**
 
 Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
 
