@@ -1,4 +1,3 @@
-Welcome to the Soft-Tarea-1 wiki!
 
 Somos un equipo de trabajo del grupo 101 de prácticas Ingeniería de la Salud
 
