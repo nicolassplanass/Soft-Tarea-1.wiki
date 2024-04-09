@@ -1,5 +1,5 @@
 
-Somos un equipo de trabajo del grupo 101 de prácticas Ingeniería de la Salud
+Somos un equipo de trabajo del grupo 101 de prácticas de Ingeniería de la Salud.
 
 **Claudia Tundidor Zamora @ctz1002**
 
