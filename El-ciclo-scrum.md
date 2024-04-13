@@ -1,4 +1,5 @@
 ### GUÍA DE CONTENIDOS 
+# El Ciclo Scrum se divide en varios capítulos:
 
 ### RESUMEN DE CONTENIDOS
 
