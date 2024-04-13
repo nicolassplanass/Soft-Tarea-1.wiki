@@ -13,7 +13,7 @@ El ciclo Scrum
 
 # RESUMEN DE CONTENIDOS 
 A fecha de la publicación de este manual, los componentes del _ciclo estándar de scrum_ son: * • Equipo scrum, compuesto de los siguientes roles: 
-* • Desarrollador. 
+* Desarrollador. 
 Cada ciclo de desarrollo o iteración **(sprint)** finaliza con la entrega de una parte operativa del producto **(incremento)**. 
 La duración de cada sprint puede ser de una hasta seis semanas, aunque se recomienda que no exceda de un mes. 
 En scrum, el equipo monitoriza la evolución de cada sprint en reuniones breves diarias donde se revisa el trabajo realizado por cada miembro el día anterior, y el previsto para el día actual. 
@@ -26,16 +26,16 @@ En scrum los equipos son autogestionados, con un ámbito de decisión suficiente
 Colaboración Todos los miembros del equipo colaboran de forma abierta con los demás, según sus capacidades y no según su rol o su puesto. 
 Mediante la autogestión y la colaboración se puede gestionar con solvencia la labor que de otra forma realizaría un gestor de proyectos. 
 33 Comprometidos e implicados Durante el desarrollo del proyecto son muchas las personas que intervienen y aportan valor, si bien con diferentes niveles de compromiso y responsabilidad, en función de lo cual se suele diferenciar entre _«comprometidos» e «implicados»_. 
-* • Comprometidos: intervienen directamente en la construcción del producto o el desarrollo del servicio. 
-* • Implicados: otras partes interesadas, tales como dirección, gerencia, comerciales, marketing, operadores del sistema que se desarrolla, soporte a usuarios, etc. 
+* Comprometidos: intervienen directamente en la construcción del producto o el desarrollo del servicio. 
+* Implicados: otras partes interesadas, tales como dirección, gerencia, comerciales, marketing, operadores del sistema que se desarrolla, soporte a usuarios, etc. 
 El origen de estos nombres es esta historia, que ilustra la diferencia entre compromiso e implicación en el proyecto. **34 Roles Propietario** del producto El _«propietario del producto» o «product owner»_ es quien toma las decisiones del cliente. 
 Su responsabilidad es el valor del producto. 
 Para simplificar la comunicación y toma de decisiones es necesario que este rol recaiga en una única persona. 
 Si el cliente es una organización grande, o con varios departamentos, puede adoptar la forma de comunicación interna que consideren oportuna, pero en el equipo de trabajo sólo se integra a una persona. 
 Ésta representa al cliente y debe tener el conocimiento y las atribuciones necesarias para tomar las decisiones que le corresponden. 
 En los desarrollos internos para la propia empresa, suele asumir este rol el product manager o el responsable de marketing. 
-Según las circunstancias del proyecto es posible incluso que el propietario del producto delegue en el equipo, o en alguien de su confianza, pero incluso en esos casos mantiene sus responsabilidades: * • Desarrollo y administración de la pila del producto. 
-* • Exposición de la visión e historias de usuario, y participación en la reunión de planificación de cada sprint **(→ «Eventos»)**. 
+Según las circunstancias del proyecto es posible incluso que el propietario del producto delegue en el equipo, o en alguien de su confianza, pero incluso en esos casos mantiene sus responsabilidades: *  Desarrollo y administración de la pila del producto. 
+* Exposición de la visión e historias de usuario, y participación en la reunión de planificación de cada sprint **(→ «Eventos»)**. 
 Esto quiere decir que es quien decide en última instancia cómo será el producto final y el orden en el que se van construyendo los incrementos; qué se pone y qué se quita, así como cuál es la prioridad de las «historias de usuario» **(→ «Artefactos»)**. 
 Como representante del cliente, también se responsabiliza de cumplir con los plazos de entrega previstos de las versiones del producto. 
 Tiene conocimiento experto sobre el entorno de negocio del cliente; sabe cuáles son sus necesidades y el objetivo que se persigue con el proyecto. 
@@ -49,19 +49,19 @@ Es posible que algún desarrollador esté especializado en áreas concretas, per
 * _Desarrollador_: Miembros del equipo que trabajan para entregar un incremento de producto al final de cada sprint.
 * _Propietario del producto (Product Owner)_: Es el representante del cliente y responsable de la gestión del product backlog.
 * _Scrum Master_: Es el responsable de asegurar que el equipo siga los principios y valores de Scrum.
-**Artefactos**: Son elementos clave que ayudan a organizar y gestionar el trabajo en Scrum.
-**Pila del producto (Product Backlog)**: Es una lista priorizada de características, funciones, mejoras y correcciones que se deben hacer en el producto.
-**Pila del sprint (Sprint Backlog)**: Es un conjunto de elementos seleccionados del product backlog para ser trabajados en el próximo sprint.
-**Incremento**: Es el resultado de cada sprint, una versión operativa del producto.
-**Eventos**: Son las reuniones que se realizan durante un sprint.
-**Sprint**: Es un ciclo de desarrollo de tiempo limitado, generalmente de dos a cuatro semanas.
-Reunión de planificación del sprint: Es una reunión al inicio de cada sprint donde el equipo decide qué trabajo se puede realizar en el próximo sprint.
-**Scrum diario**: Es una reunión diaria de 15 minutos donde el equipo revisa el progreso y planea el trabajo del día.
+* **Artefactos**: Son elementos clave que ayudan a organizar y gestionar el trabajo en Scrum.
+* **Pila del producto (Product Backlog)**: Es una lista priorizada de características, funciones, mejoras y correcciones que se deben hacer en el producto.
+* **Pila del sprint (Sprint Backlog)**: Es un conjunto de elementos seleccionados del product backlog para ser trabajados en el próximo sprint.
+* **Incremento**: Es el resultado de cada sprint, una versión operativa del producto.
+* **Eventos**: Son las reuniones que se realizan durante un sprint.
+* **Sprint**: Es un ciclo de desarrollo de tiempo limitado, generalmente de dos a cuatro semanas.
+* **Reunión de planificación del sprint**: Es una reunión al inicio de cada sprint donde el equipo decide qué trabajo se puede realizar en el próximo sprint.
+* **Scrum diario**: Es una reunión diaria de 15 minutos donde el equipo revisa el progreso y planea el trabajo del día.
 Revisión del sprint: Es una reunión al final de cada sprint donde el equipo presenta el incremento a los stakeholders.
-**Retrospectiva del sprint**: Es una reunión después de la revisión del sprint donde el equipo reflexiona sobre el último sprint.
-**Desarrollo incremental**: Es la entrega de partes funcionales del producto al final de cada iteración o sprint.
-**Autogestión**: Los equipos de Scrum son autogestionados, lo que significa que deciden cómo van a hacer su trabajo, en lugar de ser dirigidos por otros.
-**Comprometidos e implicados**: Los comprometidos son los que intervienen directamente en la construcción del producto. Los implicados son otras partes interesadas, como la dirección, gerencia, comerciales, marketing, etc.
+* **Retrospectiva del sprint**: Es una reunión después de la revisión del sprint donde el equipo reflexiona sobre el último sprint.
+* **Desarrollo incremental**: Es la entrega de partes funcionales del producto al final de cada iteración o sprint.
+* **Autogestión**: Los equipos de Scrum son autogestionados, lo que significa que deciden cómo van a hacer su trabajo, en lugar de ser dirigidos por otros.
+* **Comprometidos e implicados**: Los comprometidos son los que intervienen directamente en la construcción del producto. Los implicados son otras partes interesadas, como la dirección, gerencia, comerciales, marketing, etc.
 
 # DIAGRAMA CONECPTUAL 
 
