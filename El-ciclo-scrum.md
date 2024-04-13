@@ -1,5 +1,5 @@
 # GUÍA DE CONTENIDOS 
-## q 
+**El bloque "El ciclo scrum se divide en varias secciones:**
 # RESUMEN DE CONTENIDOS
 
 # GLOSARIO DE TÉRMINOS
