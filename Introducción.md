@@ -5,26 +5,42 @@ La gestión ágil surge como alternativa a los modelos predictivos de gestión d
 # GLOSARIO DE TERMINOS
 
 **Gestión ágil**: Enfoque de **gestión de proyectos** que prioriza la **adaptabilidad** y la entrega continua de valor.
+
 **Gestión predictiva**: Modelo de **gestión de proyectos** que se basa en la **planificación detallada** y el seguimiento estricto de **presupuestos** y **plazos**.
+
 **Entorno estable**: **Ambiente empresarial** caracterizado por una **baja tasa de cambio** y una **previsibilidad** en los **requisitos del proyecto**.
+
 **Producto mínimo viable (PMV)**: Versión inicial de un **producto** con suficientes **características** para satisfacer las **necesidades del cliente**.
+
 **Iterativo**: **Proceso** que se repite en **ciclos**, permitiendo **ajustes** y **mejoras** en cada **iteración**.
+
 **Incremental**: Enfoque de **desarrollo** que divide el trabajo en **partes pequeñas** y **entregables**, aumentando gradualmente la **funcionalidad** del producto.
+
 **Scrum**: Modelo de **desarrollo ágil** que enfatiza el trabajo en **equipo**, la **adaptabilidad** y la entrega frecuente de **incrementos de producto**.
+
 **Evento de Sprint**: Reunión periódica en **Scrum** para **planificar**, **revisar** y **adaptar** el trabajo del equipo.
+
 **Flujo de desarrollo**: **Proceso continuo** de trabajo que maximiza la **eficiencia** y la entrega de **valor**.
+
 **Marco estándar**: Conjunto de **prácticas** y **procesos establecidos** para guiar el **desarrollo de proyectos**.
+
 **Rol**: Función específica que desempeña un **individuo** dentro de un **equipo** o **proceso**.
+
 **Artefacto**: **Producto tangible** o **documento generado** durante el **desarrollo de un proyecto**.
+
 **Documentación exhaustiva**: **Detalles completos** y **extensos** sobre los **requisitos** y el **proceso de desarrollo** de un **proyecto**.
+
 **Cliente**: **Persona** o **entidad** que solicita y/o utiliza el **producto final**.
-**Adaptación**: Capacidad de **ajustarse** y **responder** a **cambios** en el **entorno** o **requisitos del proyecto**.ERMINOS 
+
+**Adaptación**: Capacidad de **ajustarse** y **responder** a **cambios** en el **entorno** o **requisitos del proyecto**
 
   
 
 # DIAGRAMA CONCEPTUAL 
 ![image](https://github.com/nicolassplanass/Soft-Tarea-1/assets/162828106/769dd5ff-f0f8-4d10-9aa8-9df2d31170cf)
+
 **Gestión de proyectos** 
+
 En este diagrama, podemos observar visualmente la gestioón de los proyectos a la hora tanto del desarrolo, como del trabajo o del conocimiento.
   
 
@@ -34,29 +50,30 @@ En este diagrama, podemos observar visualmente la gestioón de los proyectos a l
 * El iterativo se repite en ciclos, permitiendo ajustes en cada iteración, mientras que el incremental divide el trabajo en partes entregables, aumentando gradualmente la funcionalidad del producto.
 
 2. ¿Qué es Scrum?
-*Un modelo de desarrollo ágil que enfatiza el trabajo en equipo, la adaptabilidad y la entrega frecuente de incrementos de producto.
+* Un modelo de desarrollo ágil que enfatiza el trabajo en equipo, la adaptabilidad y la entrega frecuente de incrementos de producto.
 
 3. ¿Qué sucede durante un Evento de Sprint en Scrum?
-*Se planifica, revisa y adapta el trabajo del equipo.
+* Se planifica, revisa y adapta el trabajo del equipo.
 
 4. ¿Qué es un artefacto en el contexto del desarrollo de proyectos?
 * Es un producto tangible o documento generado durante el desarrollo del proyecto.
 
 5. ¿Quién es el cliente en el desarrollo de proyectos?
-*La persona o entidad que solicita y/o utiliza el producto final.
+* La persona o entidad que solicita y/o utiliza el producto final.
 
 6. ¿Qué es la gestión ágil?
-*Es un enfoque de gestión de proyectos que prioriza la adaptabilidad y la entrega continua de valor.
+* Es un enfoque de gestión de proyectos que prioriza la adaptabilidad y la entrega continua de valor.
 
 7. ¿Cómo se define el entorno estable en el texto?
-*Como un ambiente empresarial caracterizado por una baja tasa de cambio y previsibilidad en los requisitos del proyecto.
+* Como un ambiente empresarial caracterizado por una baja tasa de cambio y previsibilidad en los requisitos del proyecto.
 
 8. ¿Qué significa PMV?
-*Producto Mínimo Viable.
+* Producto Mínimo Viable.
   
 
 # ENLACES DE INTERÉS 
 Project Management Institute: https://www.pmi.org/
+
 En este enlace podemos encontrar informacion sobre la gestion de proyectos
 
 Guía Scrum.org: https://www.scrum.org/
