@@ -67,7 +67,7 @@ Revisión del sprint: Es una reunión al final de cada sprint donde el equipo pr
 CICLO ITERATIVO DE SCRUM
 
 # PREGUNTAS DE COMPRENSIÓN
-**1. ¿Cuáles son los tres roles principales en el marco de Scrum y cuál es la responsabilidad principal de cada uno?**
+1. **¿Cuáles son los tres roles principales en el marco de Scrum y cuál es la responsabilidad principal de cada uno?**
 Los tres roles principales en Scrum son: Product Owner, Scrum Master y Equipo de Desarrollo.
 ``La responsabilidad principal de cada uno es:
 ``**Product Owner **- Maximizar el valor del producto 
@@ -79,7 +79,7 @@ Los artefactos en Scrum incluyen: _Product Backlog, Sprint Backlog y Incremento 
 Las ceremonias principales en Scrum son:_ Sprint Planning, Daily Scrum, Sprint Review y Sprint Retrospective_. Son importantes para planificar el trabajo del sprint, mantener al equipo alineado y enfocado, revisar el trabajo completado y mejorar continuamente el proceso de desarrollo
 1. **¿Qué significa _"Product Backlog"_ en Scrum y cómo se utiliza durante el ciclo?**
 _"Product Backlog_es la lista de todas las características, funciones, mejoras y arreglos de errores que constituyen los requisitos del producto. Se utiliza para priorizar y gestionar el trabajo pendiente, asegurando que el equipo trabaje en lo más valioso primero.
-1.** ¿Cuál es el objetivo principal del "_Daily Scrum" o "Scrum Diario"_ en Scrum y cuál es la duración recomendada para esta reunión diaria?**
+1.** ¿Cuál es el objetivo principal del "_Daily Scrum" o "Scrum Diario"_ en Scrum y cuál es la duración recomendada para esta reunión diaria?** 
 El objetivo principal del_ "Daily Scrum"_ es sincronizar al equipo de desarrollo, compartir el progreso, identificar y abordar los obstáculos. La duración recomendada para esta reunión diaria es de 15 minutos.
 
 # ENLACES DE INTERÉS 
