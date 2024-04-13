@@ -1,4 +1,4 @@
-+
+
 # GUÍA DE CONTENIDOS  
 
 **El bloque "El ciclo scrum se divide en varias secciones:** 
