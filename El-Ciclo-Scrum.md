@@ -67,15 +67,18 @@ Revisión del sprint: Es una reunión al final de cada sprint donde el equipo pr
 
   
 
-# PREGUNTAS DE COMPRENSIÓN 
-
-  
+# PREGUNTAS DE COMPRENSIÓN
+1. ¿Cuáles son los tres roles principales en el marco de Scrum y cuál es la responsabilidad principal de cada uno?
+1. ¿Qué artefactos se utilizan en Scrum y cuál es su propósito dentro del proceso?
+1. Describe brevemente las ceremonias principales en el ciclo Scrum y explica por qué son importantes.
+1. ¿Qué significa _"Product Backlog"_ en Scrum y cómo se utiliza durante el ciclo?
+1. ¿Cuál es el objetivo principal del "_Daily Scrum" o "Scrum Diario"_ en Scrum y cuál es la duración recomendada para esta reunión diaria?
 
 # ENLACES DE INTERÉS 
 
- 
-
- 
+* ** https://www.scrummanager.com/files/scrum_master.pdf**
+* **https://es.wikipedia.org/wiki/Scrum_(desarrollo_de_software)**
+* **https://aws.amazon.com/es/what-is/scrum/**
 
 
 
