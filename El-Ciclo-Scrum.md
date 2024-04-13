@@ -1,7 +1,7 @@
 
 # GUÍA DE CONTENIDOS  
 
-**El bloque "El ciclo scrum se divide en varias secciones:** 
+**El bloque "El ciclo scrum" se divide en varias secciones:** 
 
 1. _Comprometidos e Implicados_ 
 1. _Roles_ 
