@@ -76,7 +76,7 @@ Revisión del sprint: Es una reunión al final de cada sprint donde el equipo pr
 
 # ENLACES DE INTERÉS 
 
-* ** https://www.scrummanager.com/files/scrum_master.pdf**
+* **https://www.scrummanager.com/files/scrum_master.pdf**
 * **https://es.wikipedia.org/wiki/Scrum_(desarrollo_de_software)**
 * **https://aws.amazon.com/es/what-is/scrum/**
 
