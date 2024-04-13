@@ -64,6 +64,8 @@ Revisión del sprint: Es una reunión al final de cada sprint donde el equipo pr
 
 # DIAGRAMA CONECPTUAL 
 ![Ciclo Iterativo de Scrum](https://github.com/nicolassplanass/Soft-Tarea-1/assets/162566287/1f85e30e-2319-47ca-9e86-7440a8110f02)
+**Ciclo Iterativo de Scrum**
+En este diagrama podemos observar el Ciclo Scrum bien resumido, esquematizado y con las ideas principales
 
 # PREGUNTAS DE COMPRENSIÓN
 1. **¿Cuáles son los tres roles principales en el marco de Scrum y cuál es la responsabilidad principal de cada uno?**
