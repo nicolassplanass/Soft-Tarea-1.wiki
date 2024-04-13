@@ -63,7 +63,7 @@ Revisión del sprint: Es una reunión al final de cada sprint donde el equipo pr
 * **Comprometidos e implicados**: Los comprometidos son los que intervienen directamente en la construcción del producto. Los implicados son otras partes interesadas, como la dirección, gerencia, comerciales, marketing, etc.
 
 # DIAGRAMA CONECPTUAL 
-![image](https://github.com/nicolassplanass/Soft-Tarea-1/assets/162566287/1f85e30e-2319-47ca-9e86-7440a8110f02  "Ciclo Iterativo de Scrum)
+![Ciclo Iterativo de Scrum](https://github.com/nicolassplanass/Soft-Tarea-1/assets/162566287/1f85e30e-2319-47ca-9e86-7440a8110f02)
 
 # PREGUNTAS DE COMPRENSIÓN
 1. **¿Cuáles son los tres roles principales en el marco de Scrum y cuál es la responsabilidad principal de cada uno?**
