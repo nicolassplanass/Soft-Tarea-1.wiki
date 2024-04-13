@@ -41,7 +41,7 @@ La gestión ágil surge como alternativa a los modelos predictivos de gestión d
 
 **Gestión de proyectos** 
 
-En este diagrama, podemos observar visualmente la gestioón de los proyectos a la hora tanto del desarrolo, como del trabajo o del conocimiento.
+En este diagrama, podemos observar visualmente la gestión de los proyectos a la hora tanto del desarrollo, como del trabajo o del conocimiento.
   
 
 # PREGUNTAS DE COMPRENSIÓN  
