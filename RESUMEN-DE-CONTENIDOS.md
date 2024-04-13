@@ -1,0 +1,32 @@
+A fecha de la publicación de este manual, los componentes del ciclo estándar de scrum son: • Equipo scrum, compuesto de los siguientes roles: • Desarrollador.
+Cada ciclo de desarrollo o iteración (sprint) finaliza con la entrega de una parte operativa del producto (incremento).
+La duración de cada sprint puede ser de una hasta seis semanas, aunque se recomienda que no exceda de un mes.
+En scrum, el equipo monitoriza la evolución de cada sprint en reuniones breves diarias donde se revisa el trabajo realizado por cada miembro el día anterior, y el previsto para el día actual.
+Estas reuniones son de tiempo cerrado, de 5 a 15 minutos máximo, se realizan de pie junto a un tablero o pizarra con información de las tareas del sprint y el trabajo pendiente en cada una.
+32 Scrum maneja empíricamente la evolución del proyecto con las siguientes tácticas: Revisión de las iteraciones Al finalizar cada sprint se revisa funcionalmente el resultado, con todos los implicados en el proyecto.
+Por tanto, la duración del sprint es el período de tiempo máximo para descubrir planteamientos erróneos, mejorables, o malinterpretaciones en las funcionalidades del producto.
+El desarrollo incremental ofrece al final de cada iteración una parte de producto operativa, que se puede usar, inspeccionar y evaluar.
+Las distintas fases que el desarrollo en cascada realiza de forma secuencial, una tras otra, en scrum se solapan y avanzan de forma simultánea.
+En scrum los equipos son autogestionados, con un ámbito de decisión suficiente para adoptar las resoluciones que consideren oportunas.
+Colaboración Todos los miembros del equipo colaboran de forma abierta con los demás, según sus capacidades y no según su rol o su puesto.
+Mediante la autogestión y la colaboración se puede gestionar con solvencia la labor que de otra forma realizaría un gestor de proyectos.
+33 Comprometidos e implicados Durante el desarrollo del proyecto son muchas las personas que intervienen y aportan valor, si bien con diferentes niveles de compromiso y responsabilidad, en función de lo cual se suele diferenciar entre «comprometidos» e «implicados».
+• Comprometidos: intervienen directamente en la construcción del producto o el desarrollo del servicio.
+• Implicados: otras partes interesadas, tales como dirección, gerencia, comerciales, marketing, operadores del sistema que se desarrolla, soporte a usuarios, etc.
+El origen de estos nombres es esta historia, que ilustra la diferencia entre compromiso e implicación en el proyecto.
+34 Roles Propietario del producto El «propietario del producto» o «product owner» es quien toma las decisiones del cliente.
+Su responsabilidad es el valor del producto.
+Para simplificar la comunicación y toma de decisiones es necesario que este rol recaiga en una única persona.
+Si el cliente es una organización grande, o con varios departamentos, puede adoptar la forma de comunicación interna que consideren oportuna, pero en el equipo de trabajo sólo se integra a una persona.
+Ésta representa al cliente y debe tener el conocimiento y las atribuciones necesarias para tomar las decisiones que le corresponden.
+En los desarrollos internos para la propia empresa, suele asumir este rol el product manager o el responsable de marketing.
+Según las circunstancias del proyecto es posible incluso que el propietario del producto delegue en el equipo, o en alguien de su confianza, pero incluso en esos casos mantiene sus responsabilidades: • Desarrollo y administración de la pila del producto.
+• Exposición de la visión e historias de usuario, y participación en la reunión de planificación de cada sprint (→ «Eventos»).
+Esto quiere decir que es quien decide en última instancia cómo será el producto final y el orden en el que se van construyendo los incrementos; qué se pone y qué se quita, así como cuál es la prioridad de las «historias de usuario» (→ «Artefactos»).
+Como representante del cliente, también se responsabiliza de cumplir con los plazos de entrega previstos de las versiones del producto.
+Tiene conocimiento experto sobre el entorno de negocio del cliente; sabe cuáles son sus necesidades y el objetivo que se persigue con el proyecto.
+Debe estar al corriente y realizar análisis constantes del entorno de negocio: evolución del mercado, competencia, alternativas… Y combinar esta información con la que surja del equipo durante el proceso de creación: sugerencias, alternativas técnicas, pruebas y evaluación de cada incremento.
+Es necesario que conozca scrum, 35 para realizar con solvencia las tareas que le corresponden.
+La organización debe respetar sus decisiones y no modificar prioridades ni elementos de la pila del producto.
+Desarrollador Cada uno de los profesionales que realizan el «incremento» (→ «Artefactos») de cada sprint.
+Es posible que algún desarrollador esté especializado en áreas concretas, pero la responsabilidad del desarrollo recae sobre todos
