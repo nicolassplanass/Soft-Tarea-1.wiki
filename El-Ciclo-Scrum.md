@@ -45,10 +45,10 @@ La organización debe respetar sus decisiones y no modificar prioridades ni elem
 Desarrollador Cada uno de los profesionales que realizan el «incremento» **(→ «Artefactos»)** de cada sprint. 
 Es posible que algún desarrollador esté especializado en áreas concretas, pero la responsabilidad del desarrollo recae sobre todos 
 # GLOSARIO DE TÉRMINOS 
-**Equipo Scrum**: Es el grupo de personas que trabajan juntas para entregar incrementos de producto. Está compuesto por los siguientes roles: 
-* _Desarrollador_: Miembros del equipo que trabajan para entregar un incremento de producto al final de cada sprint.
-* _Propietario del producto (Product Owner)_: Es el representante del cliente y responsable de la gestión del product backlog.
-* _Scrum Master_: Es el responsable de asegurar que el equipo siga los principios y valores de Scrum.
+* **Equipo Scrum**: Es el grupo de personas que trabajan juntas para entregar incrementos de producto. Está compuesto por los siguientes roles: 
+ 1. _Desarrollador_: Miembros del equipo que trabajan para entregar un incremento de producto al final de cada sprint.
+ 1. _Propietario del producto (Product Owner)_: Es el representante del cliente y responsable de la gestión del product backlog.
+ 1. _Scrum Master_: Es el responsable de asegurar que el equipo siga los principios y valores de Scrum.
 * **Artefactos**: Son elementos clave que ayudan a organizar y gestionar el trabajo en Scrum.
 * **Pila del producto (Product Backlog)**: Es una lista priorizada de características, funciones, mejoras y correcciones que se deben hacer en el producto.
 * **Pila del sprint (Sprint Backlog)**: Es un conjunto de elementos seleccionados del product backlog para ser trabajados en el próximo sprint.
