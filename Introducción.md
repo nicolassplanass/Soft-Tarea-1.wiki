@@ -4,6 +4,9 @@ La gestión ágil surge como alternativa a los modelos predictivos de gestión d
 
 # DIAGRAMA CONCEPTUAL
 
+# PREGUNTAS DE COMPRENSIÓN 
+
+# ENLACES DE INTERÉS
 
 
 
