@@ -76,16 +76,16 @@ La responsabilidad principal de cada uno es:
 **Product Owner**- Maximizar el valor del producto 
 **Scrum Master** - Facilitar el proceso de Scrum.
 **Equipo de Desarrollo** - Entregar incrementos de producto.
-1. **¿Qué artefactos se utilizan en Scrum y cuál es su propósito dentro del proceso?**
+2. **¿Qué artefactos se utilizan en Scrum y cuál es su propósito dentro del proceso?**
 * Los artefactos en Scrum incluyen: _Product Backlog, Sprint Backlog y Incremento del ProductO_. Su propósito es gestionar el trabajo a realizar, el trabajo planificado para un sprint específico y el resultado del trabajo realizado durante el sprint, respectivamente.
 
-1. **Describe brevemente las ceremonias principales en el ciclo Scrum y explica por qué son importantes.**
+3. **Describe brevemente las ceremonias principales en el ciclo Scrum y explica por qué son importantes.**
 * Las ceremonias principales en Scrum son:_ Sprint Planning, Daily Scrum, Sprint Review y Sprint Retrospective_. Son importantes para planificar el trabajo del sprint, mantener al equipo alineado y enfocado, revisar el trabajo completado y mejorar continuamente el proceso de desarrollo.
 
-1. **¿Qué significa _"Product Backlog"_ en Scrum y cómo se utiliza durante el ciclo?**
+4. **¿Qué significa _"Product Backlog"_ en Scrum y cómo se utiliza durante el ciclo?**
 * _"Product Backlog"_ es la lista de todas las características, funciones, mejoras y arreglos de errores que constituyen los requisitos del producto. Se utiliza para priorizar y gestionar el trabajo pendiente, asegurando que el equipo trabaje en lo más valioso primero.
 
-1. **¿Cuál es el objetivo principal del "_Daily Scrum" o "Scrum Diario"_ en Scrum y cuál es la duración recomendada para esta reunión diaria?** 
+5. **¿Cuál es el objetivo principal del "_Daily Scrum" o "Scrum Diario"_ en Scrum y cuál es la duración recomendada para esta reunión diaria?** 
 * El objetivo principal del _"Daily Scrum"_ es sincronizar al equipo de desarrollo, compartir el progreso, identificar y abordar los obstáculos. La duración recomendada para esta reunión diaria es de 15 minutos.
 
 # ENLACES DE INTERÉS 
