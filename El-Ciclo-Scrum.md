@@ -45,8 +45,23 @@ La organización debe respetar sus decisiones y no modificar prioridades ni elem
 Desarrollador Cada uno de los profesionales que realizan el «incremento» **(→ «Artefactos»)** de cada sprint. 
 Es posible que algún desarrollador esté especializado en áreas concretas, pero la responsabilidad del desarrollo recae sobre todos 
 # GLOSARIO DE TÉRMINOS 
-
-  
+**Equipo Scrum**: Es el grupo de personas que trabajan juntas para entregar incrementos de producto. Está compuesto por los siguientes roles: 
+* _Desarrollador_: Miembros del equipo que trabajan para entregar un incremento de producto al final de cada sprint.
+* _Propietario del producto (Product Owner)_: Es el representante del cliente y responsable de la gestión del product backlog.
+* _Scrum Master_: Es el responsable de asegurar que el equipo siga los principios y valores de Scrum.
+**Artefactos**: Son elementos clave que ayudan a organizar y gestionar el trabajo en Scrum.
+**Pila del producto (Product Backlog)**: Es una lista priorizada de características, funciones, mejoras y correcciones que se deben hacer en el producto.
+**Pila del sprint (Sprint Backlog)**: Es un conjunto de elementos seleccionados del product backlog para ser trabajados en el próximo sprint.
+**Incremento**: Es el resultado de cada sprint, una versión operativa del producto.
+**Eventos**: Son las reuniones que se realizan durante un sprint.
+**Sprint**: Es un ciclo de desarrollo de tiempo limitado, generalmente de dos a cuatro semanas.
+Reunión de planificación del sprint: Es una reunión al inicio de cada sprint donde el equipo decide qué trabajo se puede realizar en el próximo sprint.
+**Scrum diario**: Es una reunión diaria de 15 minutos donde el equipo revisa el progreso y planea el trabajo del día.
+Revisión del sprint: Es una reunión al final de cada sprint donde el equipo presenta el incremento a los stakeholders.
+**Retrospectiva del sprint**: Es una reunión después de la revisión del sprint donde el equipo reflexiona sobre el último sprint.
+**Desarrollo incremental**: Es la entrega de partes funcionales del producto al final de cada iteración o sprint.
+**Autogestión**: Los equipos de Scrum son autogestionados, lo que significa que deciden cómo van a hacer su trabajo, en lugar de ser dirigidos por otros.
+**Comprometidos e implicados**: Los comprometidos son los que intervienen directamente en la construcción del producto. Los implicados son otras partes interesadas, como la dirección, gerencia, comerciales, marketing, etc.
 
 # DIAGRAMA CONECPTUAL 
 
