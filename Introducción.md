@@ -77,4 +77,5 @@ Project Management Institute: https://www.pmi.org/
 En este enlace podemos encontrar informacion sobre la gestion de proyectos
 
 Guía Scrum.org: https://www.scrum.org/
+
 COn este enlace podemos encontrar informacion osficial sobre Scrum.
