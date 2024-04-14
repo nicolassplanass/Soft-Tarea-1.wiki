@@ -56,8 +56,9 @@ organizaciones ágiles no gestionan personas, sino talento.
 ![Captura de pantalla (33)](https://github.com/nicolassplanass/Soft-Tarea-1/assets/162757306/3ba903b8-183a-40a3-8550-0863e396ca2b)
 
 
-**Diagramas para retrospectivas: espina de pez y árbol**:
+**Diagramas para retrospectivas**:
 Representa las relaciones causa-efecto que actúan sobre un problema a analizar.
 
 # PREGUNTAS DE COMPRENSIÓN
+
 # ENLACES DE INTERÉS
