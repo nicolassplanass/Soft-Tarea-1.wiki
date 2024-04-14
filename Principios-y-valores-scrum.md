@@ -1,11 +1,16 @@
 # GUÍA DE CONTENIDOS
 **Este apartado se encuentra dividido en diferentes partes:**
 
-_1.Principios_
+_1.Principios_ 
+
 _2.Valores_
+
 _3.Las personas y sus roles_
+
 _4.Artefactos_
+
 _5.Eventos_
+
 _6.Prácticas para flexibilizar scrum_
 # RESUMEN DE CONTENIDOS
 Hay algo que no se suele decir en los cursos de scrum: el marco que acabamos de estudiar, las prácticas y herramientas vistas en la primera parte de este manual, no funcionan sin unos principios y valores alineados con ellas.
