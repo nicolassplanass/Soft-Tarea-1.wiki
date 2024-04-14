@@ -4,35 +4,35 @@ La gestión ágil surge como alternativa a los modelos predictivos de gestión d
 
 # GLOSARIO DE TERMINOS
 
-**Gestión ágil**: Enfoque de **gestión de proyectos** que prioriza la **adaptabilidad** y la entrega continua de valor.
+* **Gestión ágil**: Enfoque de **gestión de proyectos** que prioriza la **adaptabilidad** y la entrega continua de valor.
 
-**Gestión predictiva**: Modelo de **gestión de proyectos** que se basa en la **planificación detallada** y el seguimiento estricto de **presupuestos** y **plazos**.
+* **Gestión predictiva**: Modelo de **gestión de proyectos** que se basa en la **planificación detallada** y el seguimiento estricto de **presupuestos** y **plazos**.
 
-**Entorno estable**: **Ambiente empresarial** caracterizado por una **baja tasa de cambio** y una **previsibilidad** en los **requisitos del proyecto**.
+* **Entorno estable**: **Ambiente empresarial** caracterizado por una **baja tasa de cambio** y una **previsibilidad** en los **requisitos del proyecto**.
 
-**Producto mínimo viable (PMV)**: Versión inicial de un **producto** con suficientes **características** para satisfacer las **necesidades del cliente**.
+* **Producto mínimo viable (PMV)**: Versión inicial de un **producto** con suficientes **características** para satisfacer las **necesidades del cliente**.
 
-**Iterativo**: **Proceso** que se repite en **ciclos**, permitiendo **ajustes** y **mejoras** en cada **iteración**.
+* **Iterativo**: **Proceso** que se repite en **ciclos**, permitiendo **ajustes** y **mejoras** en cada **iteración**.
 
-**Incremental**: Enfoque de **desarrollo** que divide el trabajo en **partes pequeñas** y **entregables**, aumentando gradualmente la **funcionalidad** del producto.
+* **Incremental**: Enfoque de **desarrollo** que divide el trabajo en **partes pequeñas** y **entregables**, aumentando gradualmente la **funcionalidad** del producto.
 
-**Scrum**: Modelo de **desarrollo ágil** que enfatiza el trabajo en **equipo**, la **adaptabilidad** y la entrega frecuente de **incrementos de producto**.
+* **Scrum**: Modelo de **desarrollo ágil** que enfatiza el trabajo en **equipo**, la **adaptabilidad** y la entrega frecuente de **incrementos de producto**.
 
-**Evento de Sprint**: Reunión periódica en **Scrum** para **planificar**, **revisar** y **adaptar** el trabajo del equipo.
+* **Evento de Sprint**: Reunión periódica en **Scrum** para **planificar**, **revisar** y **adaptar** el trabajo del equipo.
 
-**Flujo de desarrollo**: **Proceso continuo** de trabajo que maximiza la **eficiencia** y la entrega de **valor**.
+* **Flujo de desarrollo**: **Proceso continuo** de trabajo que maximiza la **eficiencia** y la entrega de **valor**.
 
-**Marco estándar**: Conjunto de **prácticas** y **procesos establecidos** para guiar el **desarrollo de proyectos**.
+* **Marco estándar**: Conjunto de **prácticas** y **procesos establecidos** para guiar el **desarrollo de proyectos**.
 
-**Rol**: Función específica que desempeña un **individuo** dentro de un **equipo** o **proceso**.
+* **Rol**: Función específica que desempeña un **individuo** dentro de un **equipo** o **proceso**.
 
-**Artefacto**: **Producto tangible** o **documento generado** durante el **desarrollo de un proyecto**.
+* **Artefacto**: **Producto tangible** o **documento generado** durante el **desarrollo de un proyecto**.
 
-**Documentación exhaustiva**: **Detalles completos** y **extensos** sobre los **requisitos** y el **proceso de desarrollo** de un **proyecto**.
+* **Documentación exhaustiva**: **Detalles completos** y **extensos** sobre los **requisitos** y el **proceso de desarrollo** de un **proyecto**.
 
-**Cliente**: **Persona** o **entidad** que solicita y/o utiliza el **producto final**.
+* **Cliente**: **Persona** o **entidad** que solicita y/o utiliza el **producto final**.
 
-**Adaptación**: Capacidad de **ajustarse** y **responder** a **cambios** en el **entorno** o **requisitos del proyecto**
+* **Adaptación**: Capacidad de **ajustarse** y **responder** a **cambios** en el **entorno** o **requisitos del proyecto**
 
   
 
