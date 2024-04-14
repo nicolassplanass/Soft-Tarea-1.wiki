@@ -1,7 +1,7 @@
 # GUÍA DE CONTENIDOS
 **Este apartado se encuentra dividido en diferentes partes:**
 
-_1.Principios
+_1.Principios_
 _2.Valores_
 _3.Las personas y sus roles_
 _4.Artefactos_
