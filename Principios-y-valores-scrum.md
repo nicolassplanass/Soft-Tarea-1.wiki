@@ -1,6 +1,6 @@
 # GUÍA DE CONTENIDOS
 **Este apartado se encuentra dividido en diferentes partes:**
-### Principios
+__ Principios
 ### Valores
 ### Las personas y sus roles 
 ### Artefactos
