@@ -62,6 +62,7 @@ Representa las relaciones causa-efecto que actúan sobre un problema a analizar.
 # PREGUNTAS DE COMPRENSIÓN
 
 * **¿Cuáles son los valores fundamentales de Scrum?**
+Los valores fundamentales de Scrum son: compromiso, enfoque, apertura, respeto y coraje.
 * **¿Por qué es importante el valor de "compromiso" en Scrum?**
 * **¿Cómo promueve Scrum la transparencia en el proceso de desarrollo?**
 * **Explique cómo el principio de "inspección y adaptación" se aplica en Scrum.**
