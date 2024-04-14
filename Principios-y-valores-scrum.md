@@ -1,11 +1,11 @@
 # GUÍA DE CONTENIDOS
 Este apartado se encuentra dividido en diferentes apartados:
--Principios
--Valores
--Las personas y sus roles 
--Artefactos
--Eventos
--Prácticas para flexibilizar scrum
+##Principios
+##Valores
+##Las personas y sus roles 
+##Artefactos
+##Eventos
+##Prácticas para flexibilizar scrum
 # RESUMEN DE CONTENIDOS
 # GLOSARIOS DE TÉRMINOS
 # DIAGRAMA CONCEPTUAL
