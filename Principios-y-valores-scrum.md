@@ -1,12 +1,39 @@
 # GUÍA DE CONTENIDOS
 **Este apartado se encuentra dividido en diferentes partes:**
- Principios
+### Principios
 ### Valores
 ### Las personas y sus roles 
 ### Artefactos
 ### Eventos
 ### Prácticas para flexibilizar scrum
 # RESUMEN DE CONTENIDOS
+Hay algo que no se suele decir en los cursos de scrum: el marco que acabamos de estudiar, las prácticas y herramientas vistas en la primera parte de este manual, no funcionan sin unos principios y valores alineados con ellas.
+Scrum se asienta sobre el conocimiento tácito de las personas, así como sobre unos valores organizativos.
+Las prácticas son sólo las ramas del árbol y, sin unas buenas raíces, no darán frutos.
+Algo que conviene recordar de vez en cuando para no caer en el error de centrarnos sólo en las herramientas.
+Los modelos de gestión facilitan el desarrollo de ciertos principios de trabajo y valores de la organización, sin los cuales trabajaremos en vacío.
+Podemos encontrar empresas donde los principios están tan interiorizados que desarrollan su propio modelo de agilidad, con prácticas y técnicas diferentes a las que hemos visto, de otros modelos de agilidad o completamente originales, que dan como resultado productos innovadores y de calidad.
+Y empresas que, aplicando todas las prácticas del scrum estándar, sólo consiguen empleados alienados, desmotivados, estresados, y resultados mediocres.
+Para hacer una buena gestión, hay que estar al día de las últimas herramientas y después buscar la manera de ajustarlas al equipo, aprovechando lo que funcione y modificando o desechando lo que no; en lugar de pretender que las personas se adapten a métodos que no les convencen.
+*** Los valores y principios pueden dividirse, aunque sea por pura semántica, en función de si están detrás de las prácticas ágiles o de la cultura de la organización.
+Los «principios» son el soporte de las prácticas; los «valores», de la cultura.
+Entrega de valor Entendiendo como tal a la entrega temprana y continua de valor al cliente, para lo que es necesario que éste colabore con el equipo y se comparta y comprenda su visión.
+Atención continua a la excelencia Empleo de técnicas que garanticen la calidad de los productos y servicios y permitan detectar errores con antelación o en el momento de producirse.
+Operativa visible La información se comparte con claridad para facilitar la colaboración, identificar impedimentos de forma temprana y permitir que todo el equipo conozca el estado del producto y aporte ideas.
+Cadencia y sincronización global Este principio es más relevante cuando se intenta sincronizar a varios equipos que trabajan en productos o servicios relacionados.
+63 Personas sobre procesos La inteligencia colectiva del equipo, su conocimiento tácito, es responsable directa de la calidad del producto.
+Por último, es necesario el soporte directivo: que la gerencia de la empresa tenga una cultura afín, esté implicada y apoye a las personas con formación y recursos suficientes.
+*** Para el propósito de esta guía, que es disponer de todas las herramientas para realizar las funciones de scrum master, vamos a conocer los «principios» asociados a los roles, artefactos y eventos de scrum.
+Por último, añadiremos algunas prácticas más que, aunque no forman parte del modelo de scrum estándar, se suelen utilizar.
+64 Las personas y sus roles Aunque artefactos y eventos ayudan a desarrollar los principios ágiles, éstos tienen que ser asumidos primero por las personas.
+Sin personas con talento, comprometidas y conscientes de sus responsabilidades, las prácticas no servirán de nada.
+«Si tienes un equipo de ingenieros brillantes, que usan excelentes herramientas y prácticas de ingeniería, que comprenden de arriba abajo el ámbito tecnológico y del negocio, a los que no se les interrumpe y tienen los recursos tecnológicos que necesitan, ¡entonces puedes usar scrum!
+Es cierto que las personas así pueden construir un incremento de software en cada iteración.
+Puedes tener un grupo de idiotas que no hayan pisado una escuela, que no sepan ni de informática, ni técnicas de ingeniería de software, que se odien entre ellos, que no entiendan ni del negocio ni de las herramientas de ingeniería, y regularmente producirán mierda en cada incremento.
+El propietario del producto es quien hace posible la entrega temprana y continua de valor.
+Representa al cliente y es responsable de comunicar su visión de forma clara al equipo, para que todos se alineen hacia el mismo objetivo.
+Desarrolladores El equipo de desarrolladores es responsable de producir un incremento para el cliente con cada iteración, así como de mantener un ritmo de trabajo sostenible.
+Comprometidos con su trabajo, son responsables de aplicar una mirada crítica para mejorar sus resultados y sus métodos.
 # GLOSARIOS DE TÉRMINOS
 # DIAGRAMA CONCEPTUAL
 # PREGUNTAS DE COMPRENSIÓN
