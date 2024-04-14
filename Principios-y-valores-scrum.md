@@ -74,6 +74,6 @@ Representa las relaciones causa-efecto que actúan sobre un problema a analizar.
 
 # ENLACES DE INTERÉS
 
-**https://www.atlassian.com/es/agile/project-management/scrum-board**
-**https://www.atlassian.com/es/agile/project-management/continuous-improvement**
-**https://scrumlevel.com/files/scrumlevel.pdf**
+* **https://www.atlassian.com/es/agile/project-management/scrum-board**
+* **https://www.atlassian.com/es/agile/project-management/continuous-improvement**
+* **https://scrumlevel.com/files/scrumlevel.pdf**
