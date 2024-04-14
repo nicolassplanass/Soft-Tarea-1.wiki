@@ -35,8 +35,15 @@ Representa al cliente y es responsable de comunicar su visión de forma clara al
 Desarrolladores El equipo de desarrolladores es responsable de producir un incremento para el cliente con cada iteración, así como de mantener un ritmo de trabajo sostenible.
 Comprometidos con su trabajo, son responsables de aplicar una mirada crítica para mejorar sus resultados y sus métodos.
 # GLOSARIO DE TÉRMINOS
-* **Principios**
 * **Entrega de valor**: La entrega de valor es incierta en un mercado y entorno que cambia, la mejora forma de enfrentar este tipo de problemas es a través de un equipo autogestionado que en forma creativa aprende a adaptarse y enfrentar las situaciones que se presenten.
+* **Mejora continua**: La mejora continua es el proceso continuo de analizar el rendimiento, identificar oportunidades y realizar cambios graduales en los procesos, los productos y el personal. Al analizar y ajustar los procesos, tu empresa puede ahorrar tiempo y ofrecer un producto mejor en general.
+* **Desarrollo iterativo e incremental**: En un desarrollo iterativo e incremental el proyecto se planifica en diversos bloques temporales (en el caso de Scrum de un mes natural o hasta de dos semanas, si así se necesita) llamados iteraciones.
+* **Ritmo de trabajo sostenible**:  El objetivo central de este principio es garantizar que los equipos trabajen a un ritmo que puedan mantener a lo largo de la duración del proyecto sin sentirse abrumados o quemados.
+* **Operativa visible**: o facilita la detección temprana de problemas e impedimentos y consiste en que toda la información relativa a la funcionalidad y desarrollo del producto se encuentre accesible a todo el equipo de forma clara y directa.
+* **Cadencia y sincronización de global**: La agilidad escalada a nivel de empresa debe lograr que los equipos trabajen como 
+uno solo, con una visión compartida y una estrategia de trabajo alineada.
+* **Personas sobre procesos**: El Manifiesto Ágil afirma que valora más a los individuos y sus interacciones que a los procesos y herramientas. Esto es: la agilidad confía el valor del resultado más al conocimiento tácito de las personas que lo producen y la inteligencia colectiva que generan en equipo.
+* **Valores**: Los valores fundamentales en Scrum son esenciales para el éxito de los equipos ágiles. 
 # DIAGRAMA CONCEPTUAL
 # PREGUNTAS DE COMPRENSIÓN
 # ENLACES DE INTERÉS
