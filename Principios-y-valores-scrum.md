@@ -1,5 +1,5 @@
 # GUÍA DE CONTENIDOS
-Este apartado se encuentra dividido en diferentes partes:
+**Este apartado se encuentra dividido en diferentes partes:**
 ### Principios
 ### Valores
 ### Las personas y sus roles 
