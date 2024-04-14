@@ -44,6 +44,14 @@ Comprometidos con su trabajo, son responsables de aplicar una mirada crítica pa
 uno solo, con una visión compartida y una estrategia de trabajo alineada.
 * **Personas sobre procesos**: El Manifiesto Ágil afirma que valora más a los individuos y sus interacciones que a los procesos y herramientas. Esto es: la agilidad confía el valor del resultado más al conocimiento tácito de las personas que lo producen y la inteligencia colectiva que generan en equipo.
 * **Valores**: Los valores fundamentales en Scrum son esenciales para el éxito de los equipos ágiles. 
+* **Asertividad**: En una organización ágil, las relaciones se conducen con asertividad. Las personas expresan de forma natural sus opiniones respetando a las de los demás.
+* **Valoración del talento**: o es consecuencia del conocimiento tácito de las personas, más que de los procesos y la tecnología de la empresa, las 
+organizaciones ágiles no gestionan personas, sino talento.
+* **Claridad**: En las organizaciones ágiles, la disponibilidad y el intercambio de información entre las personas y los equipos se realiza honestamente y sin reservas, siendo los siguientes los comportamientos que reflejan la mayor o menor implantación de este valor.
+* **Confianza**: Las organizaciones ágiles permiten un diálogo abierto que propicia la implicación de las personas, que sienten que se encuentran en un entorno seguro en el que pueden exponer sus preocupaciones o sugerencias y proponer soluciones.
+* **Confianza** : Las personas saben que la organización confía en ellas y viceversa
+* **Estructura desjerarquizada**: Las organizaciones ágiles desarrollan estructuras organizativas descentralizadas, empoderando a las personas, que trabajan de forma autoorganizada.
+* **Propósito común**: es potenciar el equipo, sistematizar la colaboración y la comunicación, y alzar los valores de Scrum.
 # DIAGRAMA CONCEPTUAL
 # PREGUNTAS DE COMPRENSIÓN
 # ENLACES DE INTERÉS
