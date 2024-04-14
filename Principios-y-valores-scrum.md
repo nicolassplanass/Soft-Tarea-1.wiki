@@ -61,19 +61,19 @@ Representa las relaciones causa-efecto que actúan sobre un problema a analizar.
 
 # PREGUNTAS DE COMPRENSIÓN
 
-¿Cuáles son los valores fundamentales de Scrum?
-¿Por qué es importante el valor de "compromiso" en Scrum?
-¿Cómo promueve Scrum la transparencia en el proceso de desarrollo?
-Explique cómo el principio de "inspección y adaptación" se aplica en Scrum.
-¿Por qué se considera importante la colaboración en equipos autogestionados en Scrum?
-¿Cómo se relaciona el principio de "entrega temprana de valor" con la filosofía de Scrum?
-¿Cómo se fomenta la responsabilidad individual en Scrum?
-¿Qué significa el valor de "enfoque" en el contexto de Scrum?
-¿Cómo se reflejan los valores de Scrum en la estructura de roles dentro del marco?
-¿Qué papel juega la retroalimentación continua en el éxito de Scrum?
+* **¿Cuáles son los valores fundamentales de Scrum?**
+* **¿Por qué es importante el valor de "compromiso" en Scrum?**
+* **¿Cómo promueve Scrum la transparencia en el proceso de desarrollo?**
+* **Explique cómo el principio de "inspección y adaptación" se aplica en Scrum.**
+* **¿Por qué se considera importante la colaboración en equipos autogestionados en Scrum?**
+* **¿Cómo se relaciona el principio de "entrega temprana de valor" con la filosofía de Scrum?**
+* **¿Cómo se fomenta la responsabilidad individual en Scrum?**
+* **¿Qué significa el valor de "enfoque" en el contexto de Scrum?**
+* **¿Cómo se reflejan los valores de Scrum en la estructura de roles dentro del marco?**
+* **¿Qué papel juega la retroalimentación continua en el éxito de Scrum?**
 
 # ENLACES DE INTERÉS
 
-https://www.atlassian.com/es/agile/project-management/scrum-board
-https://www.atlassian.com/es/agile/project-management/continuous-improvement
-https://scrumlevel.com/files/scrumlevel.pdf
+**https://www.atlassian.com/es/agile/project-management/scrum-board**
+**https://www.atlassian.com/es/agile/project-management/continuous-improvement**
+**https://scrumlevel.com/files/scrumlevel.pdf**
