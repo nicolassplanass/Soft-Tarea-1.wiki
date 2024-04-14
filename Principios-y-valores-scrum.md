@@ -1,11 +1,11 @@
 # GUÍA DE CONTENIDOS
 **Este apartado se encuentra dividido en diferentes partes:**
-### Principios
-### Valores
-### Las personas y sus roles 
-### Artefactos
-### Eventos
-### Prácticas para flexibilizar scrum
+1. Principios
+1. Valores
+1. Las personas y sus roles 
+1. Artefactos
+1. Eventos
+1. Prácticas para flexibilizar scrum
 # RESUMEN DE CONTENIDOS
 Hay algo que no se suele decir en los cursos de scrum: el marco que acabamos de estudiar, las prácticas y herramientas vistas en la primera parte de este manual, no funcionan sin unos principios y valores alineados con ellas.
 Scrum se asienta sobre el conocimiento tácito de las personas, así como sobre unos valores organizativos.
