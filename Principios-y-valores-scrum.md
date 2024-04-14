@@ -53,5 +53,7 @@ organizaciones ágiles no gestionan personas, sino talento.
 * **Estructura desjerarquizada**: Las organizaciones ágiles desarrollan estructuras organizativas descentralizadas, empoderando a las personas, que trabajan de forma autoorganizada.
 * **Propósito común**: es potenciar el equipo, sistematizar la colaboración y la comunicación, y alzar los valores de Scrum.
 # DIAGRAMA CONCEPTUAL
+![Captura de pantalla (33)](https://github.com/nicolassplanass/Soft-Tarea-1/assets/162757306/3ba903b8-183a-40a3-8550-0863e396ca2b)
+
 # PREGUNTAS DE COMPRENSIÓN
 # ENLACES DE INTERÉS
