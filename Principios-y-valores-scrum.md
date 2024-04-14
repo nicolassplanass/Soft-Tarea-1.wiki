@@ -61,19 +61,19 @@ Representa las relaciones causa-efecto que actúan sobre un problema a analizar.
 
 # PREGUNTAS DE COMPRENSIÓN
 
-* **¿Cuáles son los valores fundamentales de Scrum?**
+1-¿Cuáles son los valores fundamentales de Scrum?
 * Los valores fundamentales de Scrum son: compromiso, enfoque, apertura, respeto y coraje.
-* **¿Por qué es importante el valor de "compromiso" en Scrum?**
+2-¿Por qué es importante el valor de "compromiso" en Scrum?
 * El compromiso es crucial en Scrum porque implica que todos los miembros del equipo están dedicados a alcanzar los objetivos acordados durante cada iteración (Sprint). Sin compromiso, el equipo podría no cumplir con sus compromisos, lo que afectaría la confianza y la eficacia del proceso.
-* **¿Cómo promueve Scrum la transparencia en el proceso de desarrollo?**
+3-¿Cómo promueve Scrum la transparencia en el proceso de desarrollo?
 * Scrum promueve la transparencia a través de la comunicación abierta y continua entre todos los miembros del equipo. Los artefactos de Scrum, como el tablero de tareas (Kanban) y la reunión diaria (Daily Scrum), ayudan a mantener a todos informados sobre el progreso del trabajo y los posibles problemas que puedan surgir.
-* **Explique cómo el principio de "inspección y adaptación" se aplica en Scrum.**
+4-Explique cómo el principio de "inspección y adaptación" se aplica en Scrum.
 * El principio de inspección y adaptación en Scrum se refiere a la idea de que el equipo revisa continuamente su trabajo y su proceso para identificar áreas de mejora. Esto se hace a través de la inspección de los resultados obtenidos durante cada Sprint y la adaptación del enfoque en función de los aprendizajes obtenidos.
-* **¿Por qué se considera importante la colaboración en equipos autogestionados en Scrum?**
+5-¿Por qué se considera importante la colaboración en equipos autogestionados en Scrum?
 * La colaboración es importante en equipos autogestionados en Scrum porque permite que los miembros del equipo trabajen juntos de manera efectiva para alcanzar los objetivos del proyecto. Al colaborar de manera estrecha, los equipos pueden aprovechar la diversidad de habilidades y conocimientos para resolver problemas y tomar decisiones de manera más eficiente.
-* **¿Cómo se reflejan los valores de Scrum en la estructura de roles dentro del marco?**
+6-¿Cómo se reflejan los valores de Scrum en la estructura de roles dentro del marco?
 * Los valores de Scrum se reflejan en la estructura de roles mediante la asignación de responsabilidades que promueven esos valores. Por ejemplo, el Scrum Master promueve el respeto, la apertura y el coraje, mientras que el Product Owner se enfoca en maximizar el valor entregado al cliente.
-* **¿Qué papel juega la retroalimentación continua en el éxito de Scrum?**
+7-¿Qué papel juega la retroalimentación continua en el éxito de Scrum?
 * La retroalimentación continua es esencial para el éxito de Scrum porque permite al equipo aprender y mejorar constantemente. La retroalimentación del cliente durante las demostraciones de Sprint y la retroalimentación entre los miembros del equipo durante las reuniones de retrospectiva ayudan a identificar áreas de mejora y a ajustar el proceso para optimizar el rendimiento del equipo.
 
 # ENLACES DE INTERÉS
