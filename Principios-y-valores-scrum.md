@@ -34,9 +34,9 @@ El propietario del producto es quien hace posible la entrega temprana y continua
 Representa al cliente y es responsable de comunicar su visión de forma clara al equipo, para que todos se alineen hacia el mismo objetivo.
 Desarrolladores El equipo de desarrolladores es responsable de producir un incremento para el cliente con cada iteración, así como de mantener un ritmo de trabajo sostenible.
 Comprometidos con su trabajo, son responsables de aplicar una mirada crítica para mejorar sus resultados y sus métodos.
-# GLOSARIOS DE TÉRMINOS
-Principios
-**Entrega de valor**: La entrega de valor es incierta en un mercado y entorno que cambia, la mejora forma de enfrentar este tipo de problemas es a través de un equipo autogestionado que en forma creativa aprende a adaptarse y enfrentar las situaciones que se presenten.
+# GLOSARIO DE TÉRMINOS
+* **Principios**
+* **Entrega de valor**: La entrega de valor es incierta en un mercado y entorno que cambia, la mejora forma de enfrentar este tipo de problemas es a través de un equipo autogestionado que en forma creativa aprende a adaptarse y enfrentar las situaciones que se presenten.
 # DIAGRAMA CONCEPTUAL
 # PREGUNTAS DE COMPRENSIÓN
 # ENLACES DE INTERÉS
